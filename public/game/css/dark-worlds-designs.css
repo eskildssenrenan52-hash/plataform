@@ -1,0 +1,91 @@
+/* Dark Worlds Designs - Genesis Platform (Simplified) */
+
+/* === DARK WORLDS COLOR PALETTE === */
+:root {
+    --dw-void: #050008;
+    --dw-abyss: #0a000f;
+    --dw-shadow: #150020;
+    --dw-purple: #4b0082;
+    --dw-crimson: #8b0000;
+}
+
+/* === DARK WORLD BACKGROUNDS === */
+.dark-world-bg {
+    background: #050008;
+}
+
+/* === CURSED BORDERS === */
+.cursed-border {
+    border: 2px solid #4b0082;
+}
+.void-border {
+    border: 2px solid #6600aa;
+}
+
+/* === DARK WORLD MODE BUTTON === */
+.dark-worlds-mode-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+/* === VOID ENEMIES === */
+.void-enemy {
+    filter: drop-shadow(0 0 5px rgba(102,0,170,0.5));
+}
+
+/* === CORRUPTION EFFECTS === */
+.corrupted {
+    filter: hue-rotate(240deg) saturate(1.5) brightness(0.8);
+}
+
+/* === DARK WORLD BOSS HEALTH STAGES === */
+.boss-stage-1 { background: linear-gradient(90deg, #8b0000, #ff0000) !important; }
+.boss-stage-2 { background: linear-gradient(90deg, #4b0082, #8b0000) !important; }
+.boss-stage-3 { background: linear-gradient(90deg, #000033, #4b0082) !important; }
+
+/* === SHADOW REALM OVERLAY === */
+.shadow-realm {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at center, transparent 30%, rgba(5,0,8,0.6) 100%);
+    pointer-events: none;
+    z-index: 50;
+}
+
+/* === DARK WORLD HUD === */
+.dark-hud { background: rgba(5,0,8,0.95) !important; border-color: #4b0082 !important; }
+.dark-hud span { color: #cc66ff !important; }
+
+/* === VOID ZONES === */
+.void-zone {
+    background: radial-gradient(circle, rgba(20,0,40,0.9) 0%, rgba(5,0,8,0.7) 100%);
+    border: 2px solid rgba(102,0,170,0.4);
+    border-radius: 50%;
+}
+
+/* === NIGHTMARE DIFFICULTY BADGE === */
+.badge-nightmare {
+    background: #1a0000;
+    border: 2px solid #8b0000;
+    color: #ff4444;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.badge-abyssal {
+    background: #050008;
+    border: 2px solid #6600aa;
+    color: #cc66ff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* === DARK WORLD SCREEN OVERLAY === */
+.dw-screen-overlay {
+    background: rgba(5,0,8,0.98);
+}

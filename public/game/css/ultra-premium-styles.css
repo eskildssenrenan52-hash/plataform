@@ -1,0 +1,108 @@
+/* Ultra Premium Styles - Genesis Platform (Simplified) */
+
+/* === RANK BADGES === */
+.rank-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-weight: 900;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+.rank-bronze { background: #8b4513; border: 2px solid #cd853f; color: #fff; }
+.rank-silver { background: #696969; border: 2px solid #c0c0c0; color: #fff; }
+.rank-gold { background: #b8860b; border: 2px solid #ffd700; color: #000; }
+.rank-diamond { background: #00bcd4; border: 2px solid #4fc3f7; color: #000; }
+.rank-legend { background: #6a0dad; border: 2px solid #e056ff; color: #fff; }
+.rank-god { background: linear-gradient(90deg, #ff0080, #ff8c00, #ffe600); border: 2px solid #fff; color: #fff; }
+
+/* === PREMIUM BUTTONS === */
+.btn-cyber { background: #001a33; border: 2px solid #0ff; color: #0ff; }
+.btn-fire { background: #330000; border: 2px solid #ff4500; color: #ff4500; }
+.btn-void { background: #0a0010; border: 2px solid #8000ff; color: #c080ff; }
+.btn-divine { background: #1a1a00; border: 2px solid #ffd700; color: #ffd700; }
+
+/* === TROPHY SYSTEM === */
+.trophy-display {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    background: rgba(0,0,0,0.9);
+    border: 2px solid #ffd700;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* === DAMAGE NUMBERS === */
+.dmg-normal { color: #fff; font-size: 20px; font-weight: bold; }
+.dmg-crit { color: #f00; font-size: 28px; font-weight: 900; }
+.dmg-ultra { color: #fa0; font-size: 36px; font-weight: 900; }
+.dmg-god { color: #fff; font-size: 48px; font-weight: 900; }
+
+/* === SKILL ICONS === */
+.skill-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 3px solid rgba(255,255,255,0.3);
+    background: rgba(0,0,0,0.6);
+}
+.skill-icon:hover { transform: scale(1.1); border-color: #0ff; }
+.skill-icon.active { border-color: #fa0; }
+.skill-icon.cooling { opacity: 0.5; filter: grayscale(0.8); }
+
+/* === ITEM RARITY === */
+.item-common { border-color: #888 !important; }
+.item-rare { border-color: #4488ff !important; }
+.item-epic { border-color: #aa44ff !important; }
+.item-legendary { border-color: #ff8800 !important; }
+.item-mythic { border-color: #ff0080 !important; }
+.item-divine { border-color: #ffd700 !important; }
+
+/* === BOSS HP BAR === */
+.boss-hp-bar-container {
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+    max-width: 600px;
+    z-index: 200;
+    pointer-events: none;
+}
+.boss-hp-bar {
+    height: 25px;
+    background: #1a0000;
+    border: 3px solid #f00;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.boss-hp-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #8b0000, #ff0000, #ff4500);
+    transition: width 0.3s ease;
+}
+
+/* === QUEST INDICATORS === */
+.quest-active { border-left: 4px solid #0f0 !important; }
+.quest-complete { border-left: 4px solid #ffd700 !important; opacity: 0.8; }
+.quest-progress-bar { height: 6px; border-radius: 3px; background: rgba(0,0,0,0.5); overflow: hidden; margin-top: 8px; }
+.quest-progress-fill { height: 100%; background: linear-gradient(90deg, #0f0, #0ff); transition: width 0.5s ease; }
+
+/* === COMBO COUNTER === */
+#combo-box {
+    font-size: 16px !important;
+    font-weight: 900 !important;
+}
+.combo-x2 { color: #fa0 !important; border-color: #fa0 !important; }
+.combo-x5 { color: #f0f !important; border-color: #f0f !important; }
+.combo-x10 { color: #0ff !important; border-color: #0ff !important; }

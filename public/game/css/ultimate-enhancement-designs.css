@@ -1,0 +1,191 @@
+/* Ultimate Enhancement Designs - Genesis Platform (Simplified) */
+
+/* === ENHANCEMENT SCREEN STYLES === */
+.enhancement-screen {
+    background: #0a0500;
+}
+
+/* === FORGE PANEL === */
+.forge-panel {
+    background: rgba(30,15,0,0.95);
+    border: 3px solid #ff8c00;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* === ENHANCEMENT ITEM SLOTS === */
+.enhance-slot {
+    width: 80px;
+    height: 80px;
+    border: 3px dashed rgba(255,140,0,0.4);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: rgba(0,0,0,0.5);
+    position: relative;
+}
+.enhance-slot:hover {
+    border-color: #ff8c00;
+    background: rgba(255,140,0,0.1);
+}
+.enhance-slot.filled {
+    border-color: #ffd700;
+    border-style: solid;
+    background: rgba(255,215,0,0.1);
+}
+
+/* === ENHANCEMENT LEVELS === */
+.enhance-lvl-0 { border-color: #555 !important; }
+.enhance-lvl-1 { border-color: #888 !important; }
+.enhance-lvl-2 { border-color: #4a9 !important; }
+.enhance-lvl-3 { border-color: #44f !important; }
+.enhance-lvl-4 { border-color: #a4f !important; }
+.enhance-lvl-5 { border-color: #fa0 !important; }
+.enhance-lvl-max {
+    border-color: #ffd700 !important;
+}
+
+/* === CRAFTING TABLE === */
+.crafting-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 70px);
+    grid-template-rows: repeat(3, 70px);
+    gap: 6px;
+    background: rgba(0,0,0,0.6);
+    border: 3px solid #5a3a00;
+    border-radius: 12px;
+    padding: 10px;
+}
+.crafting-cell {
+    width: 70px;
+    height: 70px;
+    background: rgba(30,20,0,0.8);
+    border: 2px solid rgba(90,60,0,0.6);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.crafting-cell:hover {
+    background: rgba(60,40,0,0.8);
+    border-color: #ff8c00;
+}
+.crafting-cell.has-item { border-color: #ffd700; background: rgba(60,50,0,0.8); }
+
+/* === MATERIAL DISPLAY === */
+.material-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: rgba(0,0,0,0.6);
+    border: 2px solid rgba(255,140,0,0.3);
+    border-radius: 12px;
+    transition: all 0.2s;
+}
+.material-card:hover {
+    border-color: #ff8c00;
+    background: rgba(255,140,0,0.05);
+}
+.material-icon { font-size: 28px; min-width: 40px; text-align: center; }
+.material-name { font-size: 13px; color: #aaa; }
+.material-amount { font-size: 18px; color: #ffd700; font-weight: bold; margin-left: auto; }
+
+/* === UPGRADE TREE === */
+.upgrade-node {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    border: 3px solid rgba(255,255,255,0.2);
+    background: rgba(0,0,0,0.7);
+    cursor: pointer;
+    position: relative;
+    transition: all 0.2s;
+}
+.upgrade-node:hover { transform: scale(1.1); }
+.upgrade-node.unlocked { border-color: #ffd700; background: rgba(60,50,0,0.8); }
+.upgrade-node.maxed { border-color: #fff; background: rgba(80,70,0,0.9); }
+.upgrade-connector {
+    height: 3px;
+    background: linear-gradient(90deg, rgba(255,215,0,0.5), rgba(255,140,0,0.5));
+    flex: 1;
+}
+
+/* === FUSION SYSTEM === */
+.fusion-chamber {
+    background: rgba(60,0,60,0.8);
+    border: 3px solid #a04fff;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+}
+
+/* === ENHANCEMENT SUCCESS/FAIL EFFECTS === */
+.enhancement-success {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,215,0,0.4), transparent 60%);
+    pointer-events: none;
+    z-index: 9998;
+}
+.enhancement-fail {
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle, rgba(255,0,0,0.3), transparent 60%);
+    pointer-events: none;
+    z-index: 9998;
+}
+
+/* === TALENT TREE STYLES === */
+.talent-node {
+    border-radius: 12px;
+    border: 2px solid rgba(0,255,0,0.3);
+    background: rgba(0,30,0,0.7);
+    padding: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.talent-node:hover {
+    border-color: #0f0;
+    background: rgba(0,60,0,0.7);
+}
+.talent-node.learned { border-color: #0f0; background: rgba(0,80,0,0.8); }
+.talent-node.locked { opacity: 0.4; cursor: not-allowed; filter: grayscale(0.8); }
+.talent-point-badge {
+    display: inline-block;
+    background: #004400;
+    border: 2px solid #0f0;
+    border-radius: 20px;
+    padding: 6px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #0f0;
+}
+
+/* === RARITY ENHANCEMENT SCREEN === */
+.rarity-preview {
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+.rarity-preview.common { background: rgba(80,80,80,0.3); border: 3px solid #888; }
+.rarity-preview.rare { background: rgba(0,30,100,0.3); border: 3px solid #44f; }
+.rarity-preview.epic { background: rgba(50,0,80,0.3); border: 3px solid #a4f; }
+.rarity-preview.legendary { background: rgba(80,40,0,0.3); border: 3px solid #fa0; }
+.rarity-preview.mythic { background: rgba(100,0,50,0.3); border: 3px solid #ff0080; }
